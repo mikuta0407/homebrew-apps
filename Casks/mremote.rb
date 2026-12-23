@@ -1,6 +1,6 @@
 cask "mremote" do
-  version "0.6.0"
-  sha256 "79f75db3eb5494b0b814815b969dbe9cd8f037006668cd33c78890b4dea1cbd8"
+  version "0.7.2"
+  sha256 "825b2ed561e69a9fc0ef7ab81656cfe47c8eb5df08e43f3e21d8f22833194b15"
 
   url "https://github.com/mikuta0407/mRemote/releases/download/v#{version}/mRemote-v#{version}-macos-arm64.zip"
   name "mRemote"
